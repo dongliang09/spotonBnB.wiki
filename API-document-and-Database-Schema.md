@@ -1,5 +1,3 @@
-# AirBnB Clone
-
 ## Database Schema Design
 
 ![./airbnb_dbdiagram.png](https://github.com/dongliang09/API-project/blob/main/airbnb_dbdiagram.png)
